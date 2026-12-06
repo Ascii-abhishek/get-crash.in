@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4.171.0/config-schema.json",
+  "name": "courses",
+  "compatibility_date": "2026-12-06",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "single-page-application"
+  }
+}

@@ -2,7 +2,7 @@ const sites = [
   {
     title: "D. El. Ed.",
     mark: "DE",
-    url: "https://deled.get-crash.in/",
+    url: "https://deled.courses.karplabs.in/",
     status: "Launching first",
     description:
       "Diploma in Elementary Education crash course with simple topic notes, tests, and progress tracking.",

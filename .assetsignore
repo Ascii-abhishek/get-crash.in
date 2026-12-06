@@ -1,0 +1,19 @@
+# Publish website files only; keep configuration, source guidance and scratch private.
+.git/
+.github/
+.agents/
+.codex
+.codex/
+.gitignore
+.assetsignore
+.env*
+.dev.vars*
+.wrangler/
+node_modules/
+TEMP/
+wrangler.*
+package*.json
+*.md
+scripts/
+diplome_desing/
+.DS_Store
